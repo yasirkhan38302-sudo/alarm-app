@@ -1,0 +1,6 @@
+{
+  "appId": "com.naqshbandi.alarm",
+  "appName": "Naqshbandi Alarm",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
